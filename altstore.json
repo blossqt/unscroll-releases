@@ -19,6 +19,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.5.15",
+          "buildVersion": "20515",
+          "date": "2026-11-30T01:30:10Z",
+          "localizedDescription": "• Unscroll 2.5.15: zoom that stays in chats, profile pictures full size, and the keyboard after editing a message",
+          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.15/Unscroll-2.5.15.ipa",
+          "size": 593834,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "2.5.14",
           "buildVersion": "20514",
           "date": "2026-11-28T02:23:13Z",
@@ -98,30 +107,21 @@
           "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.6/Unscroll-2.5.6.ipa",
           "size": 562901,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "2.5.5",
-          "buildVersion": "20505",
-          "date": "2026-10-14T22:30:34Z",
-          "localizedDescription": "• Stories: going back (a swipe right, or a tap back on someone's first story) goes to the person before, at the story you left them on, instead of skipping ahead or closing\n\niPhone: the same, on iOS 26 and later.",
-          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.5/Unscroll-2.5.5.ipa",
-          "size": 562494,
-          "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "To take a photo or video for a post, a story or a message.",
-          "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save.",
-          "NSMicrophoneUsageDescription": "To record sound with a video for a post, a story or a message."
+          "NSMicrophoneUsageDescription": "To record sound with a video for a post, a story or a message.",
+          "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save."
         }
       },
-      "version": "2.5.14",
-      "versionDate": "2026-11-28T02:23:13Z",
-      "versionDescription": "• Unscroll 2.5.14: the Hanami theme's camera button is pink too\n• Hanami theme: pink camera button in chats, serif name on the feed\n• Hanami theme: more pink again, a blush page and Hanami's pink pills",
-      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.14/Unscroll-2.5.14.ipa",
-      "size": 588843
+      "version": "2.5.15",
+      "versionDate": "2026-11-30T01:30:10Z",
+      "versionDescription": "• Unscroll 2.5.15: zoom that stays in chats, profile pictures full size, and the keyboard after editing a message",
+      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.15/Unscroll-2.5.15.ipa",
+      "size": 593834
     }
   ],
   "news": []
