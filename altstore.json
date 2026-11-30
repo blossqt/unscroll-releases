@@ -19,6 +19,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.5.16",
+          "buildVersion": "20516",
+          "date": "2026-11-30T05:07:29Z",
+          "localizedDescription": "• Unscroll 2.5.16: the Hanami theme dresses Unscroll's own screens too (#5)",
+          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.16/Unscroll-2.5.16.ipa",
+          "size": 641898,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "2.5.15",
           "buildVersion": "20515",
           "date": "2026-11-30T01:30:10Z",
@@ -98,30 +107,21 @@
           "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.7/Unscroll-2.5.7.ipa",
           "size": 562901,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "2.5.6",
-          "buildVersion": "20506",
-          "date": "2026-10-20T19:08:16Z",
-          "localizedDescription": "• DMs: pull down at the top of the inbox to refresh, as on the feed\n\niPhone: the same page scripts; pulling the inbox to refresh needs a new iPhone build, so for now it is the feed only there.",
-          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.6/Unscroll-2.5.6.ipa",
-          "size": 562901,
-          "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "To take a photo or video for a post, a story or a message.",
-          "NSMicrophoneUsageDescription": "To record sound with a video for a post, a story or a message.",
-          "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save."
+          "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save.",
+          "NSMicrophoneUsageDescription": "To record sound with a video for a post, a story or a message."
         }
       },
-      "version": "2.5.15",
-      "versionDate": "2026-11-30T01:30:10Z",
-      "versionDescription": "• Unscroll 2.5.15: zoom that stays in chats, profile pictures full size, and the keyboard after editing a message",
-      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.15/Unscroll-2.5.15.ipa",
-      "size": 593834
+      "version": "2.5.16",
+      "versionDate": "2026-11-30T05:07:29Z",
+      "versionDescription": "• Unscroll 2.5.16: the Hanami theme dresses Unscroll's own screens too (#5)",
+      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.16/Unscroll-2.5.16.ipa",
+      "size": 641898
     }
   ],
   "news": []
