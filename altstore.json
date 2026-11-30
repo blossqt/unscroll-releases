@@ -19,6 +19,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.5.17",
+          "buildVersion": "20517",
+          "date": "2026-11-30T05:20:33Z",
+          "localizedDescription": "• Unscroll 2.5.17: download photos and videos; zoom in a chat stays put",
+          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.17/Unscroll-2.5.17.ipa",
+          "size": 647727,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "2.5.16",
           "buildVersion": "20516",
           "date": "2026-11-30T05:07:29Z",
@@ -98,30 +107,21 @@
           "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.8/Unscroll-2.5.8.ipa",
           "size": 562901,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "2.5.7",
-          "buildVersion": "20507",
-          "date": "2026-11-12T01:52:24Z",
-          "localizedDescription": "• Unscroll 2.5.7: a chat's notification keeps every message you missed",
-          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.7/Unscroll-2.5.7.ipa",
-          "size": 562901,
-          "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "To take a photo or video for a post, a story or a message.",
-          "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save.",
-          "NSMicrophoneUsageDescription": "To record sound with a video for a post, a story or a message."
+          "NSMicrophoneUsageDescription": "To record sound with a video for a post, a story or a message.",
+          "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save."
         }
       },
-      "version": "2.5.16",
-      "versionDate": "2026-11-30T05:07:29Z",
-      "versionDescription": "• Unscroll 2.5.16: the Hanami theme dresses Unscroll's own screens too (#5)",
-      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.16/Unscroll-2.5.16.ipa",
-      "size": 641898
+      "version": "2.5.17",
+      "versionDate": "2026-11-30T05:20:33Z",
+      "versionDescription": "• Unscroll 2.5.17: download photos and videos; zoom in a chat stays put",
+      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.17/Unscroll-2.5.17.ipa",
+      "size": 647727
     }
   ],
   "news": []
