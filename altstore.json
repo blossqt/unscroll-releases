@@ -19,6 +19,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.5.19",
+          "buildVersion": "20519",
+          "date": "2026-12-13T05:10:04Z",
+          "localizedDescription": "• Unscroll 2.5.19: swipe to reply to a post shared in a group chat",
+          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.19/Unscroll-2.5.19.ipa",
+          "size": 648196,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "2.5.18",
           "buildVersion": "20518",
           "date": "2026-12-12T06:07:12Z",
@@ -98,15 +107,6 @@
           "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.10/Unscroll-2.5.10.ipa",
           "size": 563773,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "2.5.9",
-          "buildVersion": "20509",
-          "date": "2026-11-17T06:28:16Z",
-          "localizedDescription": "• Unscroll 2.5.9: the keyboard stays open in a share sheet's search over the DMs",
-          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.9/Unscroll-2.5.9.ipa",
-          "size": 563267,
-          "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
@@ -117,11 +117,11 @@
           "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save."
         }
       },
-      "version": "2.5.18",
-      "versionDate": "2026-12-12T06:07:12Z",
-      "versionDescription": "• Unscroll 2.5.18: a profile picture held open stays open",
-      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.18/Unscroll-2.5.18.ipa",
-      "size": 647969
+      "version": "2.5.19",
+      "versionDate": "2026-12-13T05:10:04Z",
+      "versionDescription": "• Unscroll 2.5.19: swipe to reply to a post shared in a group chat",
+      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.19/Unscroll-2.5.19.ipa",
+      "size": 648196
     }
   ],
   "news": []
