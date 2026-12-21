@@ -19,6 +19,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.5.20",
+          "buildVersion": "20520",
+          "date": "2026-12-21T21:24:57Z",
+          "localizedDescription": "• Chats and pages open faster; your messages load sooner after the app opens\n• Unscroll 2.5.20: messages already read stay out of notifications; swipe to reply to any reel; back closes sheets; fixes for reel comments, links and stories",
+          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.20/Unscroll-2.5.20.ipa",
+          "size": 651919,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "2.5.19",
           "buildVersion": "20519",
           "date": "2026-12-13T05:10:04Z",
@@ -98,15 +107,6 @@
           "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.11/Unscroll-2.5.11.ipa",
           "size": 563773,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "2.5.10",
-          "buildVersion": "20510",
-          "date": "2026-11-17T06:39:08Z",
-          "localizedDescription": "• Unscroll 2.5.10: back over a reel's comments in a chat closes the comments",
-          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.10/Unscroll-2.5.10.ipa",
-          "size": 563773,
-          "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
@@ -117,11 +117,11 @@
           "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save."
         }
       },
-      "version": "2.5.19",
-      "versionDate": "2026-12-13T05:10:04Z",
-      "versionDescription": "• Unscroll 2.5.19: swipe to reply to a post shared in a group chat",
-      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.19/Unscroll-2.5.19.ipa",
-      "size": 648196
+      "version": "2.5.20",
+      "versionDate": "2026-12-21T21:24:57Z",
+      "versionDescription": "• Chats and pages open faster; your messages load sooner after the app opens\n• Unscroll 2.5.20: messages already read stay out of notifications; swipe to reply to any reel; back closes sheets; fixes for reel comments, links and stories",
+      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.20/Unscroll-2.5.20.ipa",
+      "size": 651919
     }
   ],
   "news": []
