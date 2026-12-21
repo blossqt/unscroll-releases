@@ -19,6 +19,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "2.5.21",
+          "buildVersion": "20521",
+          "date": "2026-12-21T21:44:47Z",
+          "localizedDescription": "• Unscroll 2.5.21: holding a message reacts at once and its menu always fits; messages already read are not notified late; the Hanami search box is one shape",
+          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.21/Unscroll-2.5.21.ipa",
+          "size": 652675,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "2.5.20",
           "buildVersion": "20520",
           "date": "2026-12-21T21:24:57Z",
@@ -98,30 +107,21 @@
           "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.12/Unscroll-2.5.12.ipa",
           "size": 562555,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "2.5.11",
-          "buildVersion": "20511",
-          "date": "2026-11-24T17:38:46Z",
-          "localizedDescription": "• Unscroll 2.5.11: messages read from a tapped notification stay out of the next one",
-          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.11/Unscroll-2.5.11.ipa",
-          "size": 563773,
-          "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "To take a photo or video for a post, a story or a message.",
-          "NSMicrophoneUsageDescription": "To record sound with a video for a post, a story or a message.",
-          "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save."
+          "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save.",
+          "NSMicrophoneUsageDescription": "To record sound with a video for a post, a story or a message."
         }
       },
-      "version": "2.5.20",
-      "versionDate": "2026-12-21T21:24:57Z",
-      "versionDescription": "• Chats and pages open faster; your messages load sooner after the app opens\n• Unscroll 2.5.20: messages already read stay out of notifications; swipe to reply to any reel; back closes sheets; fixes for reel comments, links and stories",
-      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.20/Unscroll-2.5.20.ipa",
-      "size": 651919
+      "version": "2.5.21",
+      "versionDate": "2026-12-21T21:44:47Z",
+      "versionDescription": "• Unscroll 2.5.21: holding a message reacts at once and its menu always fits; messages already read are not notified late; the Hanami search box is one shape",
+      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.21/Unscroll-2.5.21.ipa",
+      "size": 652675
     }
   ],
   "news": []
