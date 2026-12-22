@@ -19,6 +19,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "0.9.1",
+          "buildVersion": "20523",
+          "date": "2026-12-22T16:54:56Z",
+          "localizedDescription": "• Unscroll 0.9.1: with the Hanami theme, the suggestions for an @ in a comment have a solid background",
+          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.1/Unscroll-0.9.1.ipa",
+          "size": 660066,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.9.0",
           "buildVersion": "20522",
           "date": "2026-12-21T22:04:14Z",
@@ -98,30 +107,21 @@
           "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.14/Unscroll-2.5.14.ipa",
           "size": 588843,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "2.5.13",
-          "buildVersion": "20513",
-          "date": "2026-11-27T22:30:35Z",
-          "localizedDescription": "• Unscroll 2.5.13: Hanami theme (Settings → Look)\n• Hanami theme: no background picture, a plain soft white page\n• Hanami theme: subtler pink, mostly white and glass\n• Hanami theme: Instagram in Hanami's look, a switch in Settings",
-          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.13/Unscroll-2.5.13.ipa",
-          "size": 588626,
-          "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "To take a photo or video for a post, a story or a message.",
-          "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save.",
-          "NSMicrophoneUsageDescription": "To record sound with a video for a post, a story or a message."
+          "NSMicrophoneUsageDescription": "To record sound with a video for a post, a story or a message.",
+          "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save."
         }
       },
-      "version": "0.9.0",
-      "versionDate": "2026-12-21T22:04:14Z",
-      "versionDescription": "• Unscroll 0.9.0: a text message that fails to send is kept and sent when the connection returns; version numbers restart at 0.9",
-      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.0/Unscroll-0.9.0.ipa",
-      "size": 658240
+      "version": "0.9.1",
+      "versionDate": "2026-12-22T16:54:56Z",
+      "versionDescription": "• Unscroll 0.9.1: with the Hanami theme, the suggestions for an @ in a comment have a solid background",
+      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.1/Unscroll-0.9.1.ipa",
+      "size": 660066
     }
   ],
   "news": []
