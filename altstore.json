@@ -19,6 +19,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "0.9.4",
+          "buildVersion": "20526",
+          "date": "2026-12-24T18:16:38Z",
+          "localizedDescription": "Unscroll now uses native navigation on supported Instagram pages. Home returns to the feed from Messages. Rapid tab switches keep your place, and unread badges update without moving screen reader focus.",
+          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.4/Unscroll-0.9.4.ipa",
+          "size": 670966,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.9.3",
           "buildVersion": "20525",
           "date": "2026-12-24T16:18:24Z",
@@ -98,15 +107,6 @@
           "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.17/Unscroll-2.5.17.ipa",
           "size": 647727,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "2.5.16",
-          "buildVersion": "20516",
-          "date": "2026-11-30T05:07:29Z",
-          "localizedDescription": "• Unscroll 2.5.16: the Hanami theme dresses Unscroll's own screens too (#5)",
-          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.16/Unscroll-2.5.16.ipa",
-          "size": 641898,
-          "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
@@ -117,11 +117,11 @@
           "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save."
         }
       },
-      "version": "0.9.3",
-      "versionDate": "2026-12-24T16:18:24Z",
-      "versionDescription": "• Unscroll 0.9.3: The feed does less work while loading and scrolling. Stories appear as soon as the list is ready.",
-      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.3/Unscroll-0.9.3.ipa",
-      "size": 660436
+      "version": "0.9.4",
+      "versionDate": "2026-12-24T18:16:38Z",
+      "versionDescription": "Unscroll now uses native navigation on supported Instagram pages. Home returns to the feed from Messages. Rapid tab switches keep your place, and unread badges update without moving screen reader focus.",
+      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.4/Unscroll-0.9.4.ipa",
+      "size": 670966
     }
   ],
   "news": []
