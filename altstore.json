@@ -19,6 +19,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "0.9.8",
+          "buildVersion": "20530",
+          "date": "2026-12-28T01:37:24Z",
+          "localizedDescription": "GIFs added to a chat are sent animated.",
+          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.8/Unscroll-0.9.8.ipa",
+          "size": 673095,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.9.7",
           "buildVersion": "20529",
           "date": "2026-12-28T00:43:13Z",
@@ -98,15 +107,6 @@
           "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.21/Unscroll-2.5.21.ipa",
           "size": 652675,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "2.5.20",
-          "buildVersion": "20520",
-          "date": "2026-12-21T21:24:57Z",
-          "localizedDescription": "• Chats and pages open faster; your messages load sooner after the app opens\n• Unscroll 2.5.20: messages already read stay out of notifications; swipe to reply to any reel; back closes sheets; fixes for reel comments, links and stories",
-          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.20/Unscroll-2.5.20.ipa",
-          "size": 651919,
-          "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
@@ -117,11 +117,11 @@
           "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save."
         }
       },
-      "version": "0.9.7",
-      "versionDate": "2026-12-28T00:43:13Z",
-      "versionDescription": "A message that cannot be sent no longer holds up the messages after it. Sending resumes sooner after a connection problem.",
-      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.7/Unscroll-0.9.7.ipa",
-      "size": 672988
+      "version": "0.9.8",
+      "versionDate": "2026-12-28T01:37:24Z",
+      "versionDescription": "GIFs added to a chat are sent animated.",
+      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.8/Unscroll-0.9.8.ipa",
+      "size": 673095
     }
   ],
   "news": []
