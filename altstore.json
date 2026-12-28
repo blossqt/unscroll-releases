@@ -19,6 +19,15 @@
       "category": "social",
       "versions": [
         {
+          "version": "0.9.6",
+          "buildVersion": "20528",
+          "date": "2026-12-28T00:34:00Z",
+          "localizedDescription": "GIFs, photos and messages are sent at once while a chat is busy loading. A GIF no longer holds up the messages after it.",
+          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.6/Unscroll-0.9.6.ipa",
+          "size": 672703,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.9.5",
           "buildVersion": "20527",
           "date": "2026-12-24T18:49:48Z",
@@ -98,15 +107,6 @@
           "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.19/Unscroll-2.5.19.ipa",
           "size": 648196,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "2.5.18",
-          "buildVersion": "20518",
-          "date": "2026-12-12T06:07:12Z",
-          "localizedDescription": "• Unscroll 2.5.18: a profile picture held open stays open",
-          "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v2.5.18/Unscroll-2.5.18.ipa",
-          "size": 647969,
-          "minOSVersion": "16.4"
         }
       ],
       "appPermissions": {
@@ -117,11 +117,11 @@
           "NSPhotoLibraryAddUsageDescription": "To save a photo you choose to save."
         }
       },
-      "version": "0.9.5",
-      "versionDate": "2026-12-24T18:49:48Z",
-      "versionDescription": "The bottom bar stays visible in the Messages inbox. To open Settings, touch and hold the Unscroll app icon. Settings no longer takes up a tab.",
-      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.5/Unscroll-0.9.5.ipa",
-      "size": 671356
+      "version": "0.9.6",
+      "versionDate": "2026-12-28T00:34:00Z",
+      "versionDescription": "GIFs, photos and messages are sent at once while a chat is busy loading. A GIF no longer holds up the messages after it.",
+      "downloadURL": "https://github.com/blossqt/unscroll-releases/releases/download/v0.9.6/Unscroll-0.9.6.ipa",
+      "size": 672703
     }
   ],
   "news": []
